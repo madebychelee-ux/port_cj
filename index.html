@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHEJEONG — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="nav">
+    <a href="/" class="nav__logo">CHEJEONG</a>
+    <div class="nav__links">
+      <a href="#projects" class="nav__link">PROJECTS</a>
+      <a href="#about" class="nav__link">ABOUT</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1 class="hero__title">
+        <span class="hero__title-line">WHAT USER'S</span>
+        <span class="hero__title-line">DON'T SEE</span>
+      </h1>
+
+      <div class="hero__visual">
+        <span class="hero__dots">···</span>
+
+        <div class="hero__lock-container">
+          <div class="hero__corner hero__corner--tl"></div>
+          <div class="hero__corner hero__corner--tr"></div>
+          <div class="hero__lock-wrapper">
+            <canvas id="lockCanvas" width="500" height="400"></canvas>
+          </div>
+        </div>
+
+        <div class="hero__sidebar">
+          <div class="hero__bracket">[<span class="hero__bracket-plus">+</span>]</div>
+          <p class="hero__description">
+            I DESIGN THE KEY BY UNDERSTANDING THE STRUCTURE INSIDE THE LOCK,<br>
+            NOT JUST THE SURFACE OF THE PROBLEM.
+          </p>
+        </div>
+
+        <div class="hero__sidebar-right">
+          <div class="hero__arrow-box">
+            <span class="hero__arrow">→</span>
+          </div>
+          <p class="hero__sidebar-text">
+            DESIGNING THE KEY<br>
+            NOT THE SURFACE
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="philosophy">
+      <div class="philosophy__decoration">+&nbsp;&nbsp;+&nbsp;&nbsp;+</div>
+      <p class="philosophy__text">
+        NOT JUST<br>
+        THE SURFACE OF THE PROBLEM.
+      </p>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="projects__grid">
+        <article class="project-card" data-index="01">
+          <span class="project-card__number">01.</span>
+          <div class="project-card__image">
+            <div class="project-card__overlay">
+              <span>VIEW PROJECT</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">UX RESEARCH & DESIGN</h3>
+          <p class="project-card__desc">사용자 경험을 깊이 이해하고 설계하는 프로젝트</p>
+        </article>
+
+        <article class="project-card" data-index="02">
+          <span class="project-card__number">02.</span>
+          <div class="project-card__image">
+            <div class="project-card__overlay">
+              <span>VIEW PROJECT</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">PRODUCT DESIGN</h3>
+          <p class="project-card__desc">문제의 본질을 파악하여 솔루션을 제시하는 프로젝트</p>
+        </article>
+
+        <article class="project-card" data-index="03">
+          <span class="project-card__number">03.</span>
+          <div class="project-card__image">
+            <div class="project-card__overlay">
+              <span>VIEW PROJECT</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">INTERACTION DESIGN</h3>
+          <p class="project-card__desc">인터랙션과 모션을 활용한 디자인 프로젝트</p>
+        </article>
+
+        <article class="project-card" data-index="04">
+          <span class="project-card__number">04.</span>
+          <div class="project-card__image">
+            <div class="project-card__overlay">
+              <span>VIEW PROJECT</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">DESIGN SYSTEM</h3>
+          <p class="project-card__desc">일관된 사용자 경험을 위한 디자인 시스템 구축</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about__container">
+        <div class="about__header">
+          <span class="about__label">[ABOUT]</span>
+          <h2 class="about__title">BEYOND THE<br>SURFACE</h2>
+        </div>
+        <div class="about__content">
+          <p class="about__text">
+            저는 사용자가 보지 못하는 구조를 설계하는 디자이너입니다.
+            표면적인 아름다움을 넘어, 문제의 본질을 이해하고
+            근본적인 솔루션을 제시합니다.
+          </p>
+          <p class="about__text">
+            자물쇠의 내부 구조를 이해해야 열쇠를 만들 수 있듯이,
+            사용자의 깊은 니즈를 파악하여 진정한 가치를 전달하는
+            디자인을 추구합니다.
+          </p>
+          <div class="about__contact">
+            <a href="mailto:hello@chejeong.com" class="about__link">hello@chejeong.com</a>
+            <div class="about__socials">
+              <a href="#" class="about__social">BEHANCE</a>
+              <a href="#" class="about__social">LINKEDIN</a>
+              <a href="#" class="about__social">INSTAGRAM</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer__copyright">© 2026 CHEJEONG</span>
+    <span class="footer__tagline">DESIGNING THE KEY, NOT THE SURFACE.</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
